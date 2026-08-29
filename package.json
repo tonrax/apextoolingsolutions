@@ -1,0 +1,11 @@
+{
+  "name": "apex-tooling",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Apex Tooling — Precision Tooling & Die Manufacturing static website",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site — no build required'",
+    "preview": "npx serve ."
+  }
+}
